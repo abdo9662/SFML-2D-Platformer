@@ -1,0 +1,44 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "build sfml",
+      "type": "shell",
+      "command": "g++",
+      "args": [
+        "-std=c++17",
+        "-g",
+
+        "main.cpp",
+        "core/Game.cpp",
+        "core/ParallaxBackground.cpp",
+        "gameplay/LevelSystem.cpp",
+        "systems/CollisionSystem.cpp",
+        "systems/Spawner.cpp",
+        "world/World.cpp",
+        "world/Player.cpp",
+        "world/Obstacle.cpp",
+        "world/Boss.cpp",
+        "world/Key.cpp",
+
+        "-IC:/msys64/ucrt64/include",
+        "-LC:/msys64/ucrt64/lib",
+
+        "-o", "game/app.exe",
+
+        "-lsfml-graphics",
+        "-lsfml-window",
+        "-lsfml-system",
+        "-lsfml-audio"
+      ],
+      "options": {
+        "cwd": "${workspaceFolder}"
+      },
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "problemMatcher": ["$gcc"]
+    }
+  ]
+}

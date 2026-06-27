@@ -1,0 +1,20 @@
+# Build output
+build/
+game/app.exe
+*.exe
+*.o
+*.obj
+
+# CMake
+CMakeFiles/
+CMakeCache.txt
+
+# Logs
+*.log
+
+# Temporary files
+*.tmp
+
+# Windows
+Thumbs.db
+Desktop.ini
